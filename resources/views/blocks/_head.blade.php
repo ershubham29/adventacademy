@@ -1,0 +1,1 @@
+@if(!empty($data['kicker']) || !empty($data['heading']) || !empty($data['intro']))<div class="sec-head">@if(!empty($data['kicker']))<div class="kicker">{{ $data['kicker'] }}</div>@endif @if(!empty($data['heading']))<h2>{{ $data['heading'] }}</h2>@endif @if(!empty($data['intro']))<p>{{ inline_html($data['intro']) }}</p>@endif</div>@endif

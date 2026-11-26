@@ -1,0 +1,1 @@
+@if(!empty($label) && !empty($url))<a class="btn {{ $style ?? 'dark' }}" href="{{ $url }}"{{ link_attrs($url) }}>{{ $label }}</a>@endif

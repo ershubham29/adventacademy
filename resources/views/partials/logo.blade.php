@@ -1,0 +1,1 @@
+<svg viewBox="0 0 100 100" @if($label ?? false) role="img" aria-label="{{ $label }}" @else aria-hidden="true" @endif><path fill="#fff" d="M50 3 98 97H70L50 55 30 97H2Z"/><path fill="#f6b800" d="M27 58 47 66V92L27 84ZM73 58 53 66V92L73 84Z"/></svg>

@@ -1,0 +1,1 @@
+@if(!empty($data['button_label']) && !empty($data['button_url']))<p class="more">@include('partials.button', ['label' => $data['button_label'], 'url' => $data['button_url'], 'style' => str_contains($data['background'] ?? '', 'dark') ? 'gold' : 'dark'])</p>@endif

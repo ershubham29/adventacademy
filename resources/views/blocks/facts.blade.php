@@ -1,0 +1,1 @@
+<section class="{{ trim('s '.($data['background'] ?? '')) }}" @if(!empty($data['anchor'])) id="{{ $data['anchor'] }}" @endif><div class="wrap">@include('blocks._head')<div class="facts">@foreach($data['items'] ?? [] as $item)<div><b>{{ $item['title'] ?? '' }}</b><span>{{ $item['text'] ?? '' }}</span></div>@endforeach</div></div></section>

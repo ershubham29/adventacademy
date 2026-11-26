@@ -1,0 +1,1 @@
+<div class="trust"><div class="wrap"><ul>@foreach($data['items'] ?? [] as $item)<li>@include('partials.icon', ['name' => $item['icon'] ?? 'star']){{ $item['text'] ?? '' }}</li>@endforeach</ul></div></div>

@@ -1,0 +1,1 @@
+@if(setting('hindi_enabled', true))<div class="lang {{ $class ?? '' }}" role="group" aria-label="{{ __('Language') }}">@foreach(\App\Http\Middleware\SetLocale::LOCALES as $code => $label)<a href="{{ locale_url($code) }}" hreflang="{{ $code }}" lang="{{ $code }}" rel="nofollow" @if(app()->getLocale() === $code) aria-current="true" @endif>{{ $label }}</a>@endforeach</div>@endif

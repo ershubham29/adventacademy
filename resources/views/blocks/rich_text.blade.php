@@ -1,0 +1,1 @@
+<section class="{{ trim('s '.($data['background'] ?? '')) }}" @if(!empty($data['anchor'])) id="{{ $data['anchor'] }}" @endif><div class="wrap policy rich">{!! $data['content'] ?? '' !!}</div></section>

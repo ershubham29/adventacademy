@@ -1,0 +1,31 @@
+- [x] notice board for publishing the news and notification (Publishing news, notification and results of test and classes)
+  - Admin: Content → Notice board. Categories: Notification, News, Test result, Class update. Pin, schedule, auto-hide date, PDF/image attachment.
+  - Website: /notices (category tabs) and /notices/{slug}; latest 5 on the home page; "New" badge for 7 days.
+- [x] team manangement in which name photo and little description (like founder, admin , teachers)
+  - Admin: Content → Team (name, designation, group, photo, qualification, short description, drag to reorder).
+  - Website: "Team" section on About, grouped by Founders / Management & admin / Teachers / Support staff.
+- [x] whatsapp now button
+  - Green floating "WhatsApp now" button with a pre-filled message; full-width bar on mobile. Site settings → WhatsApp & pop-up.
+- [x] galary and events show case
+  - Admin: Content → Events (date, time, place, cover, description, photo album); Gallery now has albums.
+  - Website: /gallery (events + photos with album filter); /events/{slug}; full-screen photo viewer.
+- [x] career page
+  - Admin: Content → Job openings; Leads → Job applications (status, notes, CV download).
+  - Website: /careers with openings and an application form (PDF/Word CV up to 5 MB, stored privately).
+- [x] testimonial by teachers and students
+  - Admin: Content → Testimonials (student / parent / teacher, photo, star rating).
+  - Website: sections on Home and About.
+- [x] instagram reels embed
+  - "Instagram reels / posts" page section: paste reel links in the page editor (Home and Gallery already have one).
+- [x] youtube video
+  - "YouTube videos" page section: paste video links in the page editor (Home and Gallery already have one).
+- [x] social media icons and links in footer and other
+  - Instagram, Facebook, YouTube, X, LinkedIn, Telegram (Site settings → Contact): top bar, footer, mobile menu, Admissions contact block.
+- [x] after scrolling page show pop up for admission query
+  - Site settings → WhatsApp & pop-up: on/off, text, image, scroll %, days before showing again. Not shown again after an enquiry is sent.
+- [x] multi language support like hindi and english
+  - English / हिन्दी switch in the header (choice is remembered). Site settings → Hindi tab for site-wide text.
+  - Every page has a "Hindi version" tab (and a "Copy English sections to Hindi" button); notices, events, team, testimonials, jobs and courses have a Hindi section.
+  - Every page is translated: Home, About, Courses (including each course), JEE & NEET, Smart Classrooms, Admissions, Fees, Notice board, Gallery and Careers. The Fees page still has "[Owner to supply]" in both languages.
+- [x] one banner and promotions area in home page for uploading some creative
+  - Admin: Content → Banners & promotions (desktop 1920×640 + optional mobile 1080×1080 creative, link, start/end dates). Several banners rotate as a slider below the hero.

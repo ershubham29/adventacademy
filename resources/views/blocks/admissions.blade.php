@@ -1,0 +1,8 @@
+<section class="{{ trim('s '.($data['background'] ?? '')) }}" @if(!empty($data['anchor'])) id="{{ $data['anchor'] }}" @endif><div class="wrap split top-al"><div>@if(!empty($data['kicker']))<div class="kicker">{{ $data['kicker'] }}</div>@endif<h2>{{ $data['heading'] ?? '' }}</h2>
+<div class="reasons" style="grid-template-columns:1fr;gap:0">
+@foreach($data['steps'] ?? [] as $i => $step)<div class="reason"><div class="n">{{ $step['marker'] ?? $i + 1 }}</div><div><h3>{{ $step['title'] ?? '' }}</h3><p>{{ inline_html(str_replace(['{phone}', '{tel}'], [setting('phone_display'), tel_link()], $step['text'] ?? '')) }}</p></div></div>
+@endforeach</div>
+@if($data['show_contact'] ?? true)<ul class="contact-list" style="margin-top:28px"><li><b>{{ __('Address') }}</b>{{ setting('address') }}</li><li><b>{{ __('Phone') }}</b><a href="{{ tel_link() }}">{{ setting('phone_international') }}</a></li><li><b>WhatsApp</b><a href="{{ wa_link(setting('whatsapp_message')) }}" target="_blank" rel="noopener">{{ __('Message us on WhatsApp') }}</a></li>@if(setting('email'))<li><b>{{ __('Email') }}</b><a href="mailto:{{ setting('email') }}">{{ setting('email') }}</a></li>@endif</ul>@include('partials.social', ['class' => 'social-dark'])@endif
+@if(!empty($data['map_button_label']) && setting('maps_url'))<p style="margin-top:24px"><a class="btn dark" href="{{ setting('maps_url') }}" target="_blank" rel="noopener">{{ $data['map_button_label'] }}</a></p>@endif
+@if(!empty($data['map_embed']))<div class="map map-embed">{!! $data['map_embed'] !!}</div>@endif</div>
+<div>@include('partials.enquiry-form', ['title' => $data['form_title'] ?? 'Send an enquiry'])</div></div></section>
