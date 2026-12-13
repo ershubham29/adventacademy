@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\BlogController;
 use App\Http\Controllers\CareerController;
 use App\Http\Controllers\EnquiryController;
 use App\Http\Controllers\EventController;
@@ -26,6 +27,8 @@ Route::middleware(SetLocale::class)->group(function () {
 
     Route::get('/notices/{notice}', [NoticeController::class, 'show'])->name('notices.show');
     Route::get('/events/{event}', [EventController::class, 'show'])->name('events.show');
+    Route::get('/blog', [BlogController::class, 'index'])->name('blog.index');
+    Route::get('/blog/{post}', [BlogController::class, 'show'])->name('blog.show');
 
     // CMS pages (keep last so it doesn't swallow other routes)
     Route::get('/{slug}', [PageController::class, 'show'])

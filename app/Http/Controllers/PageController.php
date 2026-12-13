@@ -5,6 +5,7 @@ namespace App\Http\Controllers;
 use App\Models\Event;
 use App\Models\Notice;
 use App\Models\Page;
+use App\Models\Post;
 use Illuminate\Http\Response;
 
 class PageController extends Controller
@@ -39,7 +40,8 @@ class PageController extends Controller
 
         $notices = Notice::visible()->get();
         $events = Event::visible()->get();
+        $posts = Post::visible()->get();
 
-        return response()->view('sitemap', compact('pages', 'notices', 'events'))->header('Content-Type', 'application/xml');
+        return response()->view('sitemap', compact('pages', 'notices', 'events', 'posts'))->header('Content-Type', 'application/xml');
     }
 }

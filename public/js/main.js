@@ -331,4 +331,25 @@
       art.style.setProperty('--my', 0);
     });
   }
+  // Blog share bar: native share sheet (mobile) and copy link
+  document.querySelectorAll('[data-share]').forEach(function (bar) {
+    var data = { title: bar.dataset.title, url: bar.dataset.url }, msg = bar.querySelector('.sharebar-msg');
+    var native = bar.querySelector('[data-share-native]'), copy = bar.querySelector('[data-share-copy]');
+    if (native && navigator.share) {
+      native.hidden = false;
+      native.addEventListener('click', function () { navigator.share(data).catch(function () {}); });
+    }
+    if (copy) {
+      copy.addEventListener('click', function () {
+        var done = function () { msg.textContent = copy.dataset.copied; setTimeout(function () { msg.textContent = ''; }, 2500); };
+        if (navigator.clipboard && window.isSecureContext) {
+          navigator.clipboard.writeText(data.url).then(done);
+        } else {
+          var t = document.createElement('textarea');
+          t.value = data.url; t.setAttribute('readonly', ''); t.style.position = 'fixed'; t.style.opacity = '0';
+          document.body.appendChild(t); t.select(); document.execCommand('copy'); t.remove(); done();
+        }
+      });
+    }
+  });
 })();

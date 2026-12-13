@@ -9,4 +9,10 @@
 @foreach($events as $event)
 <url><loc>{{ $event->url() }}</loc><lastmod>{{ $event->updated_at->toAtomString() }}</lastmod></url>
 @endforeach
+@if($posts->isNotEmpty())
+<url><loc>{{ route('blog.index') }}</loc><lastmod>{{ $posts->max('updated_at')->toAtomString() }}</lastmod></url>
+@endif
+@foreach($posts as $post)
+<url><loc>{{ $post->url() }}</loc><lastmod>{{ $post->updated_at->toAtomString() }}</lastmod></url>
+@endforeach
 </urlset>

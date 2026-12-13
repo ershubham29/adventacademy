@@ -78,7 +78,6 @@
     "e.g. 3 years": "जैसे 3 वर्ष",
     "e.g. M.Sc. Chemistry, B.Ed.": "जैसे M.Sc. रसायन, B.Ed.",
     "photo": "फ़ोटो",
-
     "Notification": "सूचना",
     "News": "समाचार",
     "Test result": "टेस्ट परिणाम",
@@ -93,5 +92,16 @@
     "Full-time": "पूर्णकालिक",
     "Part-time": "अंशकालिक",
     "Visiting faculty": "विज़िटिंग फ़ैकल्टी",
-    "Internship": "इंटर्नशिप"
+    "Internship": "इंटर्नशिप",
+    "Blog": "ब्लॉग",
+    "Articles, study tips and news from :name.": ":name से लेख, पढ़ाई के टिप्स और समाचार।",
+    "No posts yet. Please check back soon.": "अभी कोई पोस्ट नहीं है। कृपया जल्द फिर देखें।",
+    ":count min read|:count min read": ":count मिनट पढ़ें|:count मिनट पढ़ें",
+    "All posts": "सभी पोस्ट",
+    "More posts": "और पोस्ट",
+    "Share this post": "यह पोस्ट शेयर करें",
+    "Share": "शेयर करें",
+    "Share on :network": ":network पर शेयर करें",
+    "Copy link": "लिंक कॉपी करें",
+    "Link copied!": "लिंक कॉपी हो गया!"
 }
